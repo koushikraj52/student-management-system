@@ -1,0 +1,3 @@
+BORZ,5252,CSE,8
+jon jones,7887,CSE,9.9
+khabib,7866,CIVIL,10
